@@ -1,3 +1,4 @@
+<img width="1584" height="859" alt="Dashboard_screenshot" src="https://github.com/user-attachments/assets/84b40fdf-4086-45a9-90d2-02efdb9a5eb8" />
 
 # Sales Insights Dashboard | Microsoft Power BI
 
